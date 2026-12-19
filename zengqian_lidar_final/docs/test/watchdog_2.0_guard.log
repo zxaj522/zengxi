@@ -1,0 +1,2 @@
+[INFO] [1797660008.302803312] [student_lidar_velocity_guard]: velocity guard single publisher of /exam/drive_controller/cmd_vel_unstamped, watchdog=2.0s
+[WARN] [1797660013.489472388] [student_lidar_velocity_guard]: command stream timeout > 2.0s: locking zero
